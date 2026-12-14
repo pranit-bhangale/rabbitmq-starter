@@ -1,0 +1,14 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: producer-service
+
+# Zero RabbitMQ serialization, confirms, or DLQ YAML required.
+rabbitmq:
+  starter:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    consumer:
+      enabled: false

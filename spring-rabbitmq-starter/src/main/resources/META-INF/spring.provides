@@ -1,0 +1,4 @@
+provides=spring-rabbitmq-core,
+spring-rabbitmq-producer,
+spring-rabbitmq-consumer,
+spring-rabbitmq-autoconfigure

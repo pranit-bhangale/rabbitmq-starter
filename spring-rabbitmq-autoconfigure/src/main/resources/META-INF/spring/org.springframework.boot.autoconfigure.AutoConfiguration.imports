@@ -1,0 +1,3 @@
+rabbitmq.autoconfigure.configuration.RabbitCoreAutoConfiguration
+rabbitmq.autoconfigure.configuration.RabbitProducerAutoConfiguration
+rabbitmq.autoconfigure.configuration.RabbitConsumerAutoConfiguration

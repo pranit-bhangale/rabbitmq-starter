@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.github.pranit</groupId>
+        <artifactId>rabbitmq-starter</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>spring-rabbitmq-starter</artifactId>
+    <packaging>jar</packaging>
+
+    <name>Spring RabbitMQ Starter</name>
+    <description>Plug-and-play Spring Boot starter aggregating core, producer, consumer, and auto-configuration modules with DLQ and retry.</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.github.pranit</groupId>
+            <artifactId>spring-rabbitmq-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.github.pranit</groupId>
+            <artifactId>spring-rabbitmq-producer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.github.pranit</groupId>
+            <artifactId>spring-rabbitmq-consumer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.github.pranit</groupId>
+            <artifactId>spring-rabbitmq-autoconfigure</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-rabbitmq</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-jackson</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-rabbitmq-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>
